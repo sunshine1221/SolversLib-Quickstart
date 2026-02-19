@@ -25,7 +25,7 @@ public class DecodeTeleOp_Solvers extends CommandOpMode {
         drivetrain = new DrivetrainSubsystem(hardwareMap);
         driver = new GamepadEx(gamepad1);
 
-        // Default drive command (runs continuously). :contentReference[oaicite:7]{index=7}
+        // Default drive command (runs continuously).
         drivetrain.setDefaultCommand(new DefaultDriveCommand(
                 drivetrain,
                 () -> driver.getLeftX(),      // strafe
